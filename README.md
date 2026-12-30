@@ -10,7 +10,7 @@ I'm doing my master's in Computer and Systems Sciences at Stockholm University. 
   <li><b><a href="https://github.com/mtaimoorkhalid/rtds-fair-race">A Fair Race for Survival Models</a>:</b> we gave deep learning and classic models the same chance, 1,200 tuning runs in total. No deep model beat a tuned random survival forest.</li>
   <li><b><a href="https://github.com/mtaimoorkhalid/job-search-tool">My job search tool</a>:</b> it puts job ads from many places in one list, removes the copies and scores how well each job fits me. The code is private, but the page shows how it works.</li>
   <li><b><a href="https://github.com/mtaimoorkhalid/student-dropout-xai">Student dropout</a>:</b> a group project about explaining a model that predicts who will drop out, and when it should say "I can't tell".</li>
-  <li><b><a href="https://github.com/mtaimoorkhalid/RiderNav">RiderNav</a>:</b> an Android navigation app I made for my own food deliveries on a moped, because Google Maps kept sending me through parks.</li>
+  <li><b><a href="https://github.com/mtaimoorkhalid/RiderNav">RiderNav</a>:</b> an Android navigation app I made when I worked as a food courier, because Google Maps kept sending me through parks.</li>
   <li><b><a href="https://github.com/mtaimoorkhalid/sl_route_planner">SL Route Planner</a>:</b> you give it all the places you need to visit in a day, and it finds the best order by bus, metro and train.</li>
 </ul>
 
